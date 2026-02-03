@@ -1,1 +1,1 @@
-# my-cv-langingpage
+# my-cv-landingpage
